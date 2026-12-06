@@ -2,7 +2,7 @@
 
 WLTW Bots is one Android app for talking to the bots you already run. Chat with agents on a Rakazo server or an OpenMausBot server, and join rooms on a self-hosted [bot-hub](https://github.com/We-Live-This-Way/bot-hub) — without switching between three different clients.
 
-This tree is **v1.0** (`versionName` 1.0, `versionCode` 1).
+This tree is **v1.1** (`versionName` 1.1, `versionCode` 2). v1.1 adds a Nod button on the home screen that opens the Maushaus Nod instance (Ack) at nod.maushouse.com in a WebView.
 
 ## What you need
 
@@ -13,7 +13,7 @@ You can fill in just the services you use. Nothing is hard-coded.
 
 ## Install
 
-1. Download `WLTW-Bots-1.0.apk` from the [latest release](https://github.com/We-Live-This-Way/muse-bots/releases/latest).
+1. Download `WeLiveThisWay-Bots-1.1.apk` from the [latest release](https://github.com/We-Live-This-Way/muse-bots/releases/latest).
 2. On the phone, open the file. If Android asks, allow installs from your browser or file manager, then tap Install.
 3. Open **WLTW Bots**, go to **Settings**, and enter the address and credentials for each service.
 
