@@ -102,6 +102,9 @@ class MainActivity : Activity() {
         findViewById<Button>(R.id.btnHub).setOnClickListener {
             startActivity(Intent(this, HubActivity::class.java))
         }
+        findViewById<Button>(R.id.btnNod).setOnClickListener {
+            startActivity(Intent(this, NodActivity::class.java))
+        }
         findViewById<Button>(R.id.btnSettings).setOnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))
         }
